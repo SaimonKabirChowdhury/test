@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Happy Poultry Farm - Smart farming management platform for poultry farmers. Track batches, manage feed, monitor health, and grow your business efficiently.">
+  <meta name="keywords" content="poultry farm, farming app, agriculture, farm management, poultry health, feed management">
+  <meta name="author" content="Happy Poultry Farm">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Happy Poultry Farm">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Happy Poultry Farm - Smart Farming Solutions</title>
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Custom CSS for web optimization -->
+  <link rel="stylesheet" href="styles.css">
+
+  <script>
+    // The value below is injected by flutter build, do not touch.
+    const serviceWorkerVersion = "3606265042";
+  </script>
+  <!-- This script adds the flutter initialization JS code -->
+  <script src="flutter.js" defer></script>
+
+  <!-- ✅ Add Firebase SDKs (latest versions) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-analytics.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-storage.js"></script>
+
+  <script type="module">
+    // Import the functions you need from the SDKs you need
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/12.1.0/firebase-app.js";
+    import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.1.0/firebase-analytics.js";
+    // TODO: Add SDKs for Firebase products that you want to use
+    // https://firebase.google.com/docs/web/setup#available-libraries
+
+    // Your web app's Firebase configuration
+    // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+    const firebaseConfig = {
+      apiKey: "AIzaSyAclkKEMjBb2dQLYpg4OtYyM1a18OGUqUY",
+      authDomain: "esp32-e0a40.firebaseapp.com",
+      databaseURL: "https://esp32-e0a40-default-rtdb.asia-southeast1.firebasedatabase.app",
+      projectId: "esp32-e0a40",
+      storageBucket: "esp32-e0a40.firebasestorage.app",
+      messagingSenderId: "599759290685",
+      appId: "1:599759290685:web:f54df0838f46f2e9bbc554",
+      measurementId: "G-V65BQGMNQ9"
+    };
+
+    // Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+    const analytics = getAnalytics(app);
+  </script>
+</head>
+<body>
+  <!-- Loading indicator for web -->
+  <div id="loading" class="web-only">
+    <div class="loading-container">
+      <div class="loading-logo">
+        <div class="logo-icon">🐔</div>
+      </div>
+      <div class="loading-text">
+        <h1>Happy Poultry Farm</h1>
+        <p>Loading smart farming solutions...</p>
+      </div>
+      <div class="loading-bar">
+        <div class="loading-progress"></div>
+      </div>
+    </div>
+  </div>
+
+<script>
+  window.addEventListener('load', function(ev) {
+    // Hide loading indicator
+    const loadingElement = document.getElementById('loading');
+    if (loadingElement) {
+      loadingElement.style.display = 'none';
+    }
+    
+    // Download main.dart.js
+    _flutter.loader.loadEntrypoint({
+      serviceWorker: {
+        serviceWorkerVersion: serviceWorkerVersion,
+      }
+    }).then(function(engineInitializer) {
+      return engineInitializer.initializeEngine();
+    }).then(function(appRunner) {
+      return appRunner.runApp();
+    });
+  });
+</script>
+</body>
+</html>
